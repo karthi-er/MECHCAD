@@ -1,0 +1,6 @@
+{
+  "name": "MechCAD",
+  "description": "Parametric mechanical CAD studio with CadQuery script synthesis, real-time 3D inspection, and STL mesh analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
